@@ -1,0 +1,31 @@
+[
+  {
+    "customer_id": "C001",
+    "customer_name": "Rahul Mehta",
+    "city": "Mumbai",
+    "orders": [
+      {
+        "order_id": "ORD1001",
+        "date": "2024-01-10",
+        "products": [
+          {"product_id": "P001", "product_name": "Laptop", "price": 50000, "quantity": 1},
+          {"product_id": "P003", "product_name": "Mouse", "price": 500, "quantity": 2}
+        ]
+      }
+    ]
+  },
+  {
+    "customer_id": "C002",
+    "customer_name": "Anjali Sharma",
+    "city": "Delhi",
+    "orders": [
+      {
+        "order_id": "ORD1002",
+        "date": "2024-01-12",
+        "products": [
+          {"product_id": "P002", "product_name": "Keyboard", "price": 1500, "quantity": 1}
+        ]
+      }
+    ]
+  }
+]
